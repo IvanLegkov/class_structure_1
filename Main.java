@@ -1,5 +1,3 @@
-
-
 public class Main {
     public static void main(String[] args) {
         System.out.println("Приветствуем вас в тестовом каталоге электронной библиотеки:");
